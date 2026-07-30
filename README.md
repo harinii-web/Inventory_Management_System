@@ -21,10 +21,10 @@ A simple Inventory Management System developed using Python, Tkinter, and SQLite
 ## Screenshots
 
 ### Home
-![Home](home.png)
+![Home](home_product.png)
 
 ### Add Product
-![Add Product](add_product.png)
+![Add Product](add_products.png)
 
 ### View Products
 ![View Products](view_products.png)
